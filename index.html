@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neurodegenerative Disease Analysis</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #E6E6FA; /* Lavender background */
+            color: #4B0082; /* Indigo text for contrast */
+        }
+        header {
+            background-color: #9370DB; /* Medium purple */
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2em;
+            font-weight: bold;
+        }
+        main {
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 900px;
+            background-color: #F8F8FF; /* Ghost White for contrast */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #4B0082;
+        }
+        select, input, button {
+            padding: 10px;
+            width: 100%;
+            border: 1px solid #B0C4DE; /* Light steel blue */
+            border-radius: 5px;
+            font-size: 1em;
+            color: #4B0082;
+        }
+        button {
+            background-color: #9370DB;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #7B68EE;
+        }
+        #chartContainer {
+            margin: 20px auto;
+            text-align: center;
+        }
+        canvas {
+            max-width: 100%;
+        }
+        #resultText {
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #4B0082;
+        }
+        .action-buttons {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .action-buttons button {
+            padding: 10px 20px;
+            font-size: 1em;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #9370DB;
+            color: white;
+            border-top: 5px solid #7B68EE;
+        }
+        .welcome-message {
+            font-size: 1.5em;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #4B0082;
+        }
+        .instruction-message {
+            font-size: 1em;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #4B0082;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        NeuroPredict
+    </header>
+    <main>
+        <div class="welcome-message">Welcome to NeuroPredict</div>
+        <div class="instruction-message">
+            Please provide the necessary details about the patient's condition and lifestyle factors. 
+            The model will predict the likelihood of neurodegenerative diseases based on this information.
+        </div>
+        <form id="analysisForm">
+            <div id="fieldsContainer">
+                <!-- Fields generated dynamically in script.js -->
+            </div>
+            <button type="submit">Analyze</button>
+        </form>
+        <div id="chartContainer">
+            <canvas id="resultsChart"></canvas>
+        </div>
+        <div id="resultText"></div>
+        <div class="action-buttons">
+            <button onclick="printPage()">Print</button>
+            <button onclick="savePageAsPDF()">Save as PDF</button>
+            
+        </div>
+    </main>
+    <footer>
+        &copy; 2024 NeuroPredict System. All rights reserved.
+    </footer>
+</body>
+</html>

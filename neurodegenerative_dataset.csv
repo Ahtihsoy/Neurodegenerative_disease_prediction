@@ -1,0 +1,121 @@
+Disease,Age,Gender,Urban_Rural,Memory_Loss,Tremors,Muscle_Weakness,Muscle_Rigidity,Speech_Difficulties,Behavioral_Changes,Family_History,Smoking,Physical_Activity,Occupational_Hazards,Problem_Solving_Ability,Reaction_time_level,Sleep_Duration,Sleep_Disturbances,Dietary_Habits,Vitamin_Deficiencies,Comorbidities,Cardiovascular_Health,Stress_Levels,Depression_Anxiety_History,Alcohol_Consumption,Drug_Use,Neuroprotective_Treatments,Social_Isolation,brady_kinesia,postural_instability,Constipation
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
+ALS,45,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,6,No,Normal,Yes,Yes,Good,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Parkinson's,60,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,5,Yes,Low,No,No,Average,Low,No,No,Yes,No,Yes,No,Yes,No
+Dementia,70,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,7,No,Normal,Yes,Yes,Poor,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Huntington's,50,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,4,Yes,Low,No,No,Good,Low,No,No,Yes,No,Yes,No,Yes,No
+Alzheimer's,65,Male,Urban,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Normal,8,No,Normal,Yes,Yes,Average,High,Yes,Yes,No,Yes,No,Yes,No,Yes
+Multiple Sclerosis,55,Female,Rural,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Delayed,6,Yes,Low,No,No,Poor,Low,No,No,Yes,No,Yes,No,Yes,No
